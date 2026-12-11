@@ -1123,8 +1123,7 @@ moments:
 
 weather:
   text: "A cold, clear autumn day. Before dawn the cavalry stood to their horses 'shivering in the cold fog' (Morley, 17th Lancers); after eight mist still hung round the mountain tops while the sun shone on the sea (Russell), and by the charge the valley was clear and the brigade 'glittering in the morning sun'."
-  source: "Morley, The Cavalry Charge at Balaklava (Gutenberg 45309); Russell, The War (1855), 222-231; first and last light computed for 44.53° N, 33.62° E in local mean time (sunrise about 6:27, sunset about 17:00)"
-  light: { first: 1854-10-25T05:58, last: 1854-10-25T17:30 }
+  source: "Morley, The Cavalry Charge at Balaklava (Gutenberg 45309); Russell, The War (1855), 222-231; the sun worked out for 44.53° N, 33.62° E in local mean time (sunrise about 6:27, sunset about 17:00)"
   haze:
     - { t: 1854-10-25T05:00, amount: 0.55 }
     - { t: 1854-10-25T07:00, amount: 0.45 }
