@@ -70,21 +70,21 @@ terrain:
       estimate: true
     - kind: road
       name: Woronzoff road
-      line: [[33.5860, 44.5519], [33.5911, 44.5442], [33.5942, 44.5420], [33.6045, 44.5365], [33.6125, 44.5352], [33.6196, 44.5332], [33.6251, 44.5316], [33.6320, 44.5292], [33.6403, 44.5272], [33.6483, 44.5259], [33.6573, 44.5280], [33.6710, 44.5267], [33.6775, 44.5240]]
+      line: [[33.58604, 44.55191], [33.58609, 44.55137], [33.58680, 44.55035], [33.58850, 44.54622], [33.58904, 44.54562], [33.59415, 44.54205], [33.59456, 44.54168], [33.59685, 44.54037], [33.60446, 44.53654], [33.60592, 44.53607], [33.60748, 44.53572], [33.61229, 44.53525], [33.61405, 44.53480], [33.64352, 44.52627], [33.64501, 44.52598], [33.64714, 44.52584], [33.64891, 44.52596], [33.65041, 44.52630], [33.65330, 44.52731], [33.65547, 44.52783], [33.66027, 44.52812], [33.66304, 44.52820], [33.66453, 44.52814], [33.66599, 44.52801], [33.66727, 44.52775], [33.66857, 44.52743], [33.67348, 44.52591], [33.67498, 44.52536], [33.67751, 44.52398]]
       text: "The made road from Sevastopol to Yalta, coming down the Sapouné and running along the crest of the Causeway Heights, which carried it 'as a natural viaduct'."
-      source: "Kinglake vol. V; course of today's Yalta road on the same crest (OpenStreetMap 67K-1), with Wikimapia 38786314 and 39258535 (stretches of the old road beside it)"
+      source: "Kinglake vol. V; Fay, Plan de la Chersonèse (1855) and Bogdanovich's plan (1876), which both run it down the Sapouné and along the crest past No. 4 and No. 3; drawn on the course of today's Yalta road (67K-1, OpenStreetMap), which follows it, with Wikimapia 38786314 and 39258535 (stretches of the old road beside it)"
       estimate: true
     - kind: road
       name: Road from Balaclava to Sevastopol
-      line: [[33.5999, 44.5014], [33.5975, 44.5085], [33.5952, 44.5148], [33.5944, 44.5170], [33.5850, 44.5215], [33.5720, 44.5262], [33.5620, 44.5290]]
+      line: [[33.59989, 44.50164], [33.59900, 44.50356], [33.59891, 44.50483], [33.59851, 44.50568], [33.59849, 44.50712], [33.59888, 44.50903], [33.59890, 44.50965], [33.59854, 44.51142], [33.59831, 44.51191], [33.59735, 44.51322], [33.59568, 44.51453], [33.59515, 44.51507], [33.59472, 44.51568], [33.59443, 44.51628], [33.59410, 44.51761], [33.59416, 44.51916], [33.59399, 44.51949], [33.59373, 44.51968], [33.59175, 44.52039], [33.59073, 44.52059], [33.58881, 44.52078], [33.58439, 44.52066], [33.58246, 44.52051], [33.58129, 44.52031], [33.58042, 44.52034], [33.57884, 44.52088], [33.57730, 44.52122], [33.57597, 44.52188], [33.57506, 44.52209], [33.57397, 44.52201], [33.57135, 44.52210], [33.57077, 44.52201], [33.57040, 44.52188], [33.56931, 44.52114], [33.56770, 44.52072], [33.56689, 44.52070], [33.56603, 44.52082], [33.56507, 44.52082], [33.56413, 44.52099], [33.56246, 44.52162], [33.56116, 44.52237], [33.55790, 44.52502], [33.55704, 44.52599], [33.55427, 44.53016]]
       text: "The British army's only supply road, from the harbour through Kadikoi to the Col and up onto the Chersonese."
-      source: "Kinglake vol. V (the road 'passed up by way of the Col'); Fay, Plan de la Chersonèse (1855)"
+      source: "Kinglake vol. V (the road 'passed up by way of the Col'); Fay, Plan de la Chersonèse (1855); drawn on the course of today's road from Balaklava through Kadykovka up to the Col (OpenStreetMap), which follows it"
       estimate: true
     - kind: road
       name: Road from Kadikoi to the Traktir bridge
-      line: [[33.5944, 44.5170], [33.6050, 44.5220], [33.6165, 44.5270], [33.6262, 44.5308], [33.6330, 44.5380], [33.6400, 44.5480], [33.6480, 44.5585]]
-      text: "Crossed the Causeway Heights between Redoubts No. 2 and No. 3 and the North Valley to the Traktir bridge."
-      source: "Military Encyclopaedia (Sytin), 'Balaklava' (Nos. 2 and 3 'on both sides of the road ... through the Traktir bridge'); Bogdanovich's map (1876)"
+      line: [[33.59830, 44.51870], [33.61260, 44.52400], [33.61357, 44.52593], [33.61464, 44.52864], [33.61499, 44.52898], [33.61600, 44.52948], [33.61612, 44.52964], [33.61630, 44.53088], [33.61658, 44.53195], [33.61960, 44.53320], [33.62735, 44.54023], [33.62821, 44.54088], [33.63025, 44.54201], [33.63102, 44.54272], [33.63284, 44.54511], [33.63510, 44.54726], [33.63647, 44.54876], [33.64110, 44.55299], [33.64196, 44.55364], [33.64303, 44.55418], [33.64400, 44.55478], [33.64480, 44.55547], [33.64635, 44.55687], [33.64703, 44.55762], [33.64750, 44.55850]]
+      text: "Left Kadikoi north-eastwards, crossed the Causeway Heights just east of Redoubt No. 4, and ran across the North Valley and down a ravine to the Traktir bridge."
+      source: "Fay, Plan de la Chersonèse (1855) and Bogdanovich's plan (1876), which both draw it nearly straight and cross the Causeway Heights between No. 4 and No. 3; from the foot of the heights to the crest on the course of today's Krestovskogo Street (OpenStreetMap); elsewhere traced along the lie of the land near the line the two plans draw"
       estimate: true
     - kind: village
       name: Kadikoi
@@ -1139,7 +1139,7 @@ notes:
   - Unit positions and tracks are reconstructions from the cited accounts, chiefly Kinglake's fifth volume, Russell's letter, the London Gazette despatches and the Russian reports of Liprandi, Ryzhov, Kubitovich and Kozhukhov. Where these give a time, it is used; between them units move at an even pace. Frontages of Russian columns and of the French and British infantry are estimates.
   - The redoubts are placed on the knolls of the Causeway Heights from OpenStreetMap, Wikimapia and the elevation data. Their numbering follows Kinglake, with Canrobert's Hill as No. 1 and the Arabtabia as No. 3. Raglan did not count Canrobert's Hill, so his No. 1 is No. 2 here; Wikimapia gives the name Arab-Tabia to the hill of No. 5.
   - The Heavy Brigade's route is reconstructed. Kinglake says only that it marched nearly parallel with the ridge, 700-800 yards below its summit, skirting the Light Brigade's camp and a vineyard, and that the Russians were about 400 yards off when it charged. Where the cavalry camp and the vineyard were is estimated.
-  - The roads other than the Woronzoff road, the aqueduct's course and the extent of the villages and gardens are estimates from the 1855-1876 maps and today's map; the Chernaya is drawn on its modern course.
+  - The roads follow Fay's plan (1855) and Bogdanovich's (1876), which agree on their routes; where today's roads lie on the same line (the Yalta road along the Causeway Heights, the road from Balaclava through Kadykovka to the Col, Krestovskogo Street up to the Causeway Heights) they are drawn on them, and elsewhere along the lie of the land near the line the plans draw. Neither plan is exact to better than a few hundred metres. The aqueduct's course and the extent of the villages and gardens are estimates from the same maps and today's; the Chernaya is drawn on its modern course.
   - Strengths of the Light Brigade's regiments are Russell's counts of men in and men back; Kinglake's totals (673 in, 195 mounted after) differ from them. The Russian strengths are given in squadrons and battalions, as the sources disagree too widely on men.
   - Where the people stood is taken from the accounts where it is told; otherwise they are drawn with the unit they led. Liprandi's own position is not recorded.
   - The ground in 1854 is estimated from the elevation data with modern quarries, a reservoir and works filled in. Today vineyards, roads and villages cover most of the battlefield.
