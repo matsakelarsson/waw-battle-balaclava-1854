@@ -1,0 +1,20 @@
+# Findings of `npm run tracks` (tools/check-tracks.mjs) that the battle means.
+# One key per line as the check prints it after "allow:", with why.
+
+# The Ottoman troops are a side of their own on the map, so the check counts
+# them as enemies of the British; they were allies, and stood beside them.
+close tr-r1 × al-barker  # rallied on the right of the 93rd by Barker's guns (Campbell, Kinglake)
+close tr-r3 × al-invalids  # formed on the left of the 93rd, next to Daveney's invalids (Campbell)
+close tr-r4 × al-93rd  # marching back past the 93rd to man No. 4 again at Cathcart's order
+
+# The Light Brigade covers about 2 km from 11:10 to the guns at 11:17 (Russell,
+# Kinglake): a trot held to 250 m/min, then the canter and gallop of the last
+# minutes, 400-470 m/min, into the battery's canister.
+fast al-17l 11:15  # first line, the pace quickening into the gallop
+fast al-17l 11:16  # first line, the last 250 yards at the gallop
+fast al-13ld 11:15  # first line, the pace quickening into the gallop
+fast al-13ld 11:16  # first line, the last 250 yards at the gallop
+fast al-11h 11:16  # second line, at the gallop past the north end of the battery
+fast al-4ld 11:16  # third line, at the gallop into the battery at 11:19
+fast al-8h 11:16  # third line, at the gallop past the right of the battery at 11:19
+fast al-8h 11:24  # Shewell charges the lancers across the line of retreat (Kinglake)
