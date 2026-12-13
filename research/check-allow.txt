@@ -1,11 +1,6 @@
 # Findings of `npm run tracks` (tools/check-tracks.mjs) that the battle means.
 # One key per line as the check prints it after "allow:", with why.
-
-# The Ottoman troops are a side of their own on the map, so the check counts
-# them as enemies of the British; they were allies, and stood beside them.
-close tr-r1 × al-barker  # rallied on the right of the 93rd by Barker's guns (Campbell, Kinglake)
-close tr-r3 × al-invalids  # formed on the left of the 93rd, next to Daveney's invalids (Campbell)
-close tr-r4 × al-93rd  # marching back past the 93rd to man No. 4 again at Cathcart's order
+allies: allies ottomans  # the Ottoman redoubt garrisons fought beside the British (Campbell, Kinglake)
 
 # The Light Brigade covers about 2 km from 11:10 to the guns at 11:17 (Russell,
 # Kinglake): a trot held to 250 m/min, then the canter and gallop of the last
@@ -18,3 +13,4 @@ fast al-11h 11:16  # second line, at the gallop past the north end of the batter
 fast al-4ld 11:16  # third line, at the gallop into the battery at 11:19
 fast al-8h 11:16  # third line, at the gallop past the right of the battery at 11:19
 fast al-8h 11:24  # Shewell charges the lancers across the line of retreat (Kinglake)
+overlap tr-r4 × al-4div  # No. 4's Turks go back into the redoubt at Cathcart's order as his division forms beside it, and it marches off past them at 16:20
