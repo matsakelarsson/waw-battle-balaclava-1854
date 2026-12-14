@@ -64,4 +64,4 @@ Made from [waw-battle-template](https://github.com/matsakelarsson/waw-battle-tem
 its README tells the `battle.yaml` format and BATTLES.md how battle sites
 work. `npm install`, `npm test`, `npm run build`, `node tools/serve.mjs`.
 
-GPL-3.0 (LICENSE).
+GPL-3.0 (LICENSE), with the attribution terms in NOTICE.md.
